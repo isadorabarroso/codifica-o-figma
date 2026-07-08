@@ -1,0 +1,999 @@
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    font-family:"Times New Roman", serif;
+    background:#ffffff;
+    color:#000;
+}
+
+
+header{
+    width:100%;
+    background:#fff;
+}
+
+
+.topo{
+    max-width:1200px;
+    margin:20px auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+
+.logo img{
+    width:220px;
+}
+
+
+.cadastro{
+    position:absolute;
+    right:0;
+    top:10px;
+}
+
+
+.cadastro input{
+    width:180px;
+    height:35px;
+    padding:8px;
+    border:none;
+    background:#f8bfd1;
+    border-radius:5px;
+    font-size:14px;
+}
+
+
+
+
+nav{
+    border-bottom:5px solid #58A8F5;
+    padding-bottom:20px;
+}
+
+
+nav ul{
+    max-width:900px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    list-style:none;
+}
+
+
+nav li{
+    list-style:none;
+}
+
+
+nav a{
+    display:block;
+    width:120px;
+    padding:12px 0;
+    text-align:center;
+    text-decoration:none;
+    background:#f7bfd1;
+    color:#000;
+    font-weight:bold;
+    border-radius:6px;
+    transition:.3s;
+}
+
+
+nav a:hover{
+    background:#ee8fb2;
+    transform:translateY(-3px);
+}
+
+
+.promocao{
+    text-align:center;
+    margin:50px 0;
+}
+
+
+.promocao h1{
+    color:#58A8F5;
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+
+.promocao h2{
+    color:#58A8F5;
+    font-size:40px;
+    margin:10px 0;
+}
+
+
+.numero{
+    display:block;
+    color:#58A8F5;
+    font-size:70px;
+    font-weight:bold;
+}
+
+
+.produtos{
+    max-width:1200px;
+    margin:70px auto;
+    display:flex;
+    justify-content:space-around;
+    align-items:flex-end;
+}
+
+
+.card{
+    width:260px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+
+.destaque{
+    transform:translateY(50px);
+}
+
+
+.imagem{
+    width:240px;
+    height:300px;
+    border:2px solid #000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#fff;
+}
+
+
+.imagem img{
+    width:90%;
+    height:90%;
+    object-fit:contain;
+}
+
+
+.informacoes{
+    width:240px;
+    background:#f7bfd1;
+    text-align:center;
+}
+
+
+.informacoes h3{
+    padding:10px;
+    font-size:24px;
+}
+
+
+.informacoes p{
+    font-size:22px;
+    padding:5px;
+    font-weight:bold;
+}
+
+
+.preco-antigo{
+    text-decoration:line-through;
+    color:#444;
+}
+
+
+.por{
+    color:#222;
+    font-size:18px !important;
+}
+
+
+.gratis{
+    color:red;
+    font-size:30px !important;
+}
+
+
+footer{
+    margin-top:120px;
+    background:#63A9F6;
+    color:#000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:40px 80px;
+}
+
+
+.footer-esquerda h2{
+    font-size:42px;
+    margin-bottom:25px;
+}
+
+
+.footer-esquerda p{
+    font-size:22px;
+    margin:12px 0;
+}
+
+
+.footer-direita{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+
+.footer-direita img{
+    width:55px;
+    transition:.3s;
+}
+
+
+.footer-direita img:hover{
+    transform:scale(1.15);
+}
+
+
+@media(max-width:1000px){
+
+
+.topo{
+    flex-direction:column;
+}
+
+
+.cadastro{
+    position:static;
+    margin-top:20px;
+}
+
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+
+.produtos{
+    flex-direction:column;
+    align-items:center;
+    gap:40px;
+}
+
+
+.destaque{
+    transform:none;
+}
+
+
+footer{
+    flex-direction:column;
+    text-align:center;
+    gap:30px;
+}
+
+
+.footer-direita{
+    flex-direction:row;
+}
+
+
+}
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    font-family:"Times New Roman", serif;
+    background:#ffffff;
+    color:#000;
+}
+
+
+
+
+header{
+    width:100%;
+    background:#fff;
+}
+
+
+.topo{
+    max-width:1200px;
+    margin:20px auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+
+.logo img{
+    width:220px;
+}
+
+
+.cadastro{
+    position:absolute;
+    right:0;
+    top:10px;
+}
+
+
+.cadastro input{
+    width:180px;
+    height:35px;
+    padding:8px;
+    border:none;
+    border-radius:5px;
+    background:#f7bfd1;
+    font-size:14px;
+}
+
+
+
+
+nav{
+    border-bottom:5px solid #5fa8f5;
+    padding-bottom:20px;
+}
+
+
+nav ul{
+    max-width:900px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    list-style:none;
+}
+
+
+nav a{
+    display:block;
+    width:120px;
+    padding:12px 0;
+    text-align:center;
+    text-decoration:none;
+    color:#000;
+    font-weight:bold;
+    background:#f7bfd1;
+    border-radius:6px;
+    transition:.3s;
+}
+
+
+nav a:hover{
+    background:#eb8fb1;
+    transform:translateY(-3px);
+}
+
+
+
+
+.sobre{
+    max-width:1200px;
+    margin:60px auto 80px;
+}
+
+
+.sobre h1{
+    text-align:center;
+    color:#5fa8f5;
+    font-size:55px;
+    margin-bottom:50px;
+    letter-spacing:2px;
+}
+
+
+.conteudo-sobre{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+}
+
+
+.texto{
+    flex:1;
+    background:#f7bfd1;
+    padding:35px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+
+.texto p{
+    font-size:22px;
+    line-height:1.8;
+    text-align:justify;
+    margin-bottom:20px;
+}
+
+
+.imagem-sobre{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+
+.imagem-sobre img{
+    width:100%;
+    max-width:420px;
+    border:3px solid #5fa8f5;
+    border-radius:10px;
+    transition:.4s;
+}
+
+
+.imagem-sobre img:hover{
+    transform:scale(1.03);
+}
+
+
+
+
+footer{
+    background:#63a9f6;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:40px 80px;
+}
+
+
+.footer-esquerda h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+
+.footer-esquerda p{
+    font-size:22px;
+    margin:10px 0;
+}
+
+
+.footer-direita{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+
+.footer-direita img{
+    width:55px;
+    transition:.3s;
+}
+
+
+.footer-direita img:hover{
+    transform:scale(1.15);
+}
+
+
+
+
+@media(max-width:900px){
+
+
+    .topo{
+        flex-direction:column;
+    }
+
+
+    .cadastro{
+        position:static;
+        margin-top:20px;
+    }
+
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+
+    .conteudo-sobre{
+        flex-direction:column;
+    }
+
+
+    .texto{
+        width:100%;
+    }
+
+
+    .imagem-sobre img{
+        width:80%;
+    }
+
+
+    footer{
+        flex-direction:column;
+        text-align:center;
+        gap:30px;
+    }
+
+
+    .footer-direita{
+        flex-direction:row;
+    }
+
+
+}
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    font-family:"Times New Roman", serif;
+    background:#ffffff;
+    color:#000;
+}
+
+
+
+
+
+
+header{
+    width:100%;
+    background:#fff;
+}
+
+
+.topo{
+    max-width:1200px;
+    margin:20px auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+
+.logo img{
+    width:220px;
+}
+
+
+.cadastro{
+    position:absolute;
+    right:0;
+    top:10px;
+}
+
+
+.cadastro input{
+    width:180px;
+    height:35px;
+    padding:8px;
+    border:none;
+    border-radius:5px;
+    background:#f7bfd1;
+    font-size:14px;
+}
+
+
+
+
+nav{
+    border-bottom:5px solid #5fa8f5;
+    padding-bottom:20px;
+}
+
+
+nav ul{
+    max-width:900px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    list-style:none;
+}
+
+
+nav a{
+    display:block;
+    width:120px;
+    padding:12px 0;
+    text-align:center;
+    text-decoration:none;
+    color:#000;
+    background:#f7bfd1;
+    font-weight:bold;
+    border-radius:6px;
+    transition:.3s;
+}
+
+
+nav a:hover{
+    background:#eb8fb1;
+    transform:translateY(-3px);
+}
+
+
+
+
+
+
+.titulo{
+    text-align:center;
+    margin:50px 0;
+}
+
+
+.titulo h1{
+    color:#5fa8f5;
+    font-size:55px;
+    letter-spacing:2px;
+}
+
+
+
+
+.produtos{
+
+
+    max-width:1100px;
+
+
+    margin:60px auto 90px;
+
+
+    display:grid;
+
+
+    grid-template-columns:repeat(2,1fr);
+
+
+    gap:50px;
+
+
+    justify-items:center;
+
+
+}
+
+
+.card{
+
+
+    width:280px;
+
+
+    background:#fff;
+
+
+    border-radius:10px;
+
+
+    overflow:hidden;
+
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+
+    transition:.3s;
+
+
+}
+
+
+.card:hover{
+
+
+    transform:translateY(-8px);
+
+
+}
+
+
+.foto{
+
+
+    width:100%;
+
+
+    height:320px;
+
+
+    border:2px solid #000;
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    background:#fff;
+
+
+}
+
+
+.foto img{
+
+
+    width:90%;
+
+
+    height:90%;
+
+
+    object-fit:contain;
+
+
+}
+
+
+.info{
+
+
+    background:#f7bfd1;
+
+
+    text-align:center;
+
+
+    padding:20px;
+
+
+}
+
+
+.info h3{
+
+
+    font-size:28px;
+
+
+    margin-bottom:10px;
+
+
+}
+
+
+.info p{
+
+
+    font-size:24px;
+
+
+    font-weight:bold;
+
+
+    margin-bottom:18px;
+
+
+}
+
+
+.info button{
+
+
+    width:140px;
+
+
+    height:42px;
+
+
+    border:none;
+
+
+    background:#5fa8f5;
+
+
+    color:#fff;
+
+
+    font-size:18px;
+
+
+    border-radius:6px;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+}
+
+
+.info button:hover{
+
+
+    background:#347fd4;
+
+
+}
+
+
+
+
+
+
+footer{
+
+
+    background:#63a9f6;
+
+
+    display:flex;
+
+
+    justify-content:space-between;
+
+
+    align-items:center;
+
+
+    padding:40px 80px;
+
+
+}
+
+
+.footer-esquerda h2{
+
+
+    font-size:40px;
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+.footer-esquerda p{
+
+
+    font-size:22px;
+
+
+    margin:10px 0;
+
+
+}
+
+
+.footer-direita{
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    gap:20px;
+
+
+}
+
+
+.footer-direita img{
+
+
+    width:55px;
+
+
+    transition:.3s;
+
+
+}
+
+
+.footer-direita img:hover{
+
+
+    transform:scale(1.15);
+
+
+}
+
+
+
+
+@media(max-width:900px){
+
+
+.topo{
+
+
+    flex-direction:column;
+
+
+}
+
+
+.cadastro{
+
+
+    position:static;
+
+
+    margin-top:20px;
+
+
+}
+
+
+nav ul{
+
+
+    flex-wrap:wrap;
+
+
+    justify-content:center;
+
+
+    gap:15px;
+
+
+}
+
+
+.produtos{
+
+
+    grid-template-columns:1fr;
+
+
+}
+
+
+footer{
+
+
+    flex-direction:column;
+
+
+    text-align:center;
+
+
+    gap:30px;
+
+
+}
+
+
+.footer-direita{
+
+
+    flex-direction:row;
+
+
+}
+
+
+}
+
+
